@@ -39,8 +39,6 @@ My goal is to work as a software architect full-time. I hold the iSAQB CPSA-F, I
 | [Microservices-SpringBoot-SpringCloud](https://github.com/gmavridakis/Microservices-SpringBoot-SpringCloud) | Hands-on microservices build-out with Spring Boot and Spring Cloud. | Java, Spring Boot, Spring Cloud |
 | [JAX-RS-Java-Persistence-ORM](https://github.com/gmavridakis/JAX-RS-Java-Persistence-ORM) and [SOAP-JAX-WS-RPC](https://github.com/gmavridakis/SOAP-JAX-WS-RPC) | Java web services both ways: a REST API with JPA persistence and JUnit tests, and an RPC-style SOAP endpoint with its client. | Java, JAX-RS 2.0, JPA, JUnit, JAX-WS |
 | [SocketIO-Angular-Nodejs-MicrosoftSQL](https://github.com/gmavridakis/SocketIO-Angular-Nodejs-MicrosoftSQL) | Real-time full-stack demo: an Angular UI talks to a Node.js server over Socket.IO, which updates SQL Server. | Angular, Node.js, Socket.IO, MS SQL |
-| [Students-CRUD-Angular-SpringBoot-Hibernate-MySQL](https://github.com/gmavridakis/Students-CRUD-Angular-SpringBoot-Hibernate-MySQL) | A classic layered CRUD application end to end. | Angular, Spring Boot, Hibernate, MySQL |
-| [Electron-PharmacyDestopApplication](https://github.com/gmavridakis/Electron-PharmacyDestopApplication) | Desktop application for tracking client information in a pharmacy. | Electron, NeDB |
 
 NTUA coursework (for example [ntua-advanced-databases](https://github.com/gmavridakis/ntua-advanced-databases) on Hadoop HDFS and the [clearSKY](https://github.com/gmavridakis/saas-project-clearsky) SaaS project) and a Colab notebooks playground live in the [repository list](https://github.com/gmavridakis?tab=repositories).
 
