@@ -1,7 +1,7 @@
 <h1 align="center">Grigoris Mavridakis</h1>
 
 <p align="center">
-  Team Leader @ European Dynamics &nbsp;·&nbsp; Athens, Greece &nbsp;·&nbsp; working my way to Software Architect
+  Team Leader @ European Dynamics &nbsp;·&nbsp; Software Architect on selected projects &nbsp;·&nbsp; Athens, Greece
 </p>
 
 <p align="center">
@@ -12,29 +12,29 @@
   <a href="https://www.isaqb.org/certifications/cpsa-certifications/cpsa-foundation-level/"><img src="https://img.shields.io/badge/iSAQB-CPSA--F_certified-1F6FB2?style=flat" alt="iSAQB CPSA-F"></a>
 </p>
 
-I build and lead the delivery of backend-heavy systems, mostly Java and Spring on Kubernetes with Angular or Flutter in front, for public-sector and enterprise clients. I started in tech in 2017 on a service desk, built Magento e-shops, spent three years at Scorpio Group delivering Java, Angular and Azure solutions, and joined European Dynamics in 2022 to engineer a large EU public-sector platform. Since 2025 I lead a team there, owning technical analysis, architecture decisions, effort estimation and the evaluation of new technologies.
+I build and lead the delivery of backend-heavy systems — Java and Spring services, Python NLP and speech components, Kubernetes and GPU-backed VMs — for public-sector and enterprise clients. I started in tech in 2017 on a service desk, built Magento e-shops, spent three years at Scorpio Group delivering Java, Angular and Azure solutions, and joined European Dynamics in 2022 to engineer a large EU public-sector platform. Since 2025 I lead a team there, owning technical analysis, architecture decisions, effort estimation and the evaluation of new technologies; in 2026 I also took the software-architect role on a second project and wrote the architecture sections of a public tender.
 
-My end goal is to become a software architect. I hold the iSAQB CPSA-F and I am deliberately widening my range: a second bachelor's degree in Electrical & Computer Engineering at NTUA alongside full-time work, an MIT course on LLM-based agents, and a habit of turning whatever I learn into small reusable pieces. Learning a new technology and then finding where it fits in a real system is the part of this job I enjoy most.
+My goal is to work as a software architect full-time. I hold the iSAQB CPSA-F, I am studying Electrical & Computer Engineering at NTUA alongside full-time work, and I completed an MIT course on LLM-based agents. I enjoy learning new technologies and finding where they fit in a real system.
 
 ## Tech stack
 
 | Area | Technologies |
 | --- | --- |
-| Backend | Java / Java EE, Spring Boot, Spring, Hibernate & JPA, jBPM, JAX-RS & JAX-WS, Node.js, Python (Django, NLP scripts), PHP (Symfony, Magento) |
+| Backend | Java / Java EE, Spring Boot, Spring, Hibernate & JPA, jBPM, JAX-RS & JAX-WS, Python (NLP services, Django), Node.js, PHP (Symfony, Magento) |
 | Frontend & mobile | Angular (incl. major-version upgrades), Flutter & Dart, React & React Native, Electron |
-| Data | Oracle, Microsoft SQL Server, MySQL, PostgreSQL, MongoDB, Firebase; SPARQL, XML & XSLT |
-| Integration & messaging | Apache Kafka, Apache Camel, Apache NiFi, WebSockets, REST & SOAP web services |
-| Cloud & platform | Kubernetes, Docker, Azure (App Services, Functions, Application Gateway, Logic Apps, Blob Storage), Cloud Functions, MinIO, RHEL, JBoss & Tomcat |
+| Data | Oracle, PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, Firebase; Flyway migrations; SPARQL, XML & XSLT |
+| Integration & messaging | Apache Kafka, Apache Camel, Apache NiFi, WebSockets, REST & SOAP web services; e-file exchange standards (xDomea, xJustiz) |
+| Cloud & platform | Kubernetes, Docker, Google Cloud (Cloud Functions) and cloud-to-on-premises migration, S3-compatible object storage (MinIO), GPU-backed VMs, Azure (App Services, Functions, Application Gateway, Logic Apps, Blob Storage), RHEL, JBoss & Tomcat |
 | Identity & security | OAuth 2.0, SAML 2.0 (ADFS), Keycloak, Azure Active Directory B2B/B2C, MSAL, Key Vault |
-| DevOps & observability | GitLab, Jenkins CI/CD pipelines, Elastic Stack (ELK), workflow automation (incl. Puppeteer) |
-| AI / LLM | Prompt engineering, RAG, text embeddings, LLM evaluation, Mistral models (Nemo, Ministral), Speechmatics, Claude agent skills |
-| Ways of working | Agile / Scrum with Jira, technical analysis & effort estimation, architecture and technical documentation (incl. tenders), client & stakeholder management |
+| DevOps & documentation | GitLab, Jenkins CI/CD pipelines, Elastic Stack (ELK), MkDocs docs-as-code, component diagrams, workflow automation (incl. Puppeteer) |
+| AI / LLM | RAG, LangGraph agents, Langfuse tracing & evaluation, prompt engineering, text embeddings, Mistral models (Nemo, Ministral), Speechmatics speech-to-text, real-time translation, Claude Code skills |
+| Ways of working | Agile / Scrum with Jira, technical analysis & effort estimation, architecture reviews and technical offers, tender writing, client & stakeholder management, onboarding and 1-1s |
 
 ## Featured projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [ai](https://github.com/gmavridakis/ai) | A library of small, focused Claude agent skills (`token-optimizer`, `response-self-review`, `debug-from-raw-logs`, more on the roadmap). A daily scheduled Claude routine writes the next skill from `ROADMAP.md` and refines the oldest existing one. | Markdown skills, Claude, scheduled automation |
+| [ai](https://github.com/gmavridakis/ai) | A library of 24 reusable Claude skills — diagnostic field manuals for a polyglot stack (Java/Spring, Node, Django, Angular, React, React Native, Flutter) plus engineering practices such as debugging from raw logs, estimation and scoping, incident response and safe refactoring — with an evaluation harness, a linter, a generated index and a daily maintenance routine that writes the next skill from `ROADMAP.md`. | Markdown skills, Python evals, Claude Code, scheduled automation |
 | [MscThesis-RefactorIIFE](https://github.com/gmavridakis/MscThesis-RefactorIIFE) | MSc thesis (AUEB): a codemod that detects immediately-invoked function expressions and refactors them into ES6 classes and modules. | JavaScript, JSCodeshift, AST transforms |
 | [Microservices-SpringBoot-SpringCloud](https://github.com/gmavridakis/Microservices-SpringBoot-SpringCloud) | Hands-on microservices build-out with Spring Boot and Spring Cloud. | Java, Spring Boot, Spring Cloud |
 | [JAX-RS-Java-Persistence-ORM](https://github.com/gmavridakis/JAX-RS-Java-Persistence-ORM) and [SOAP-JAX-WS-RPC](https://github.com/gmavridakis/SOAP-JAX-WS-RPC) | Java web services both ways: a REST API with JPA persistence and JUnit tests, and an RPC-style SOAP endpoint with its client. | Java, JAX-RS 2.0, JPA, JUnit, JAX-WS |
@@ -42,12 +42,13 @@ My end goal is to become a software architect. I hold the iSAQB CPSA-F and I am 
 | [Students-CRUD-Angular-SpringBoot-Hibernate-MySQL](https://github.com/gmavridakis/Students-CRUD-Angular-SpringBoot-Hibernate-MySQL) | A classic layered CRUD application end to end. | Angular, Spring Boot, Hibernate, MySQL |
 | [Electron-PharmacyDestopApplication](https://github.com/gmavridakis/Electron-PharmacyDestopApplication) | Desktop application for tracking client information in a pharmacy. | Electron, NeDB |
 
-Older experiments (React Native, Python + MongoDB, Angular 7 + Node.js, to-do apps in a few stacks) and my NTUA coursework live in the [repository list](https://github.com/gmavridakis?tab=repositories).
+NTUA coursework (for example [ntua-advanced-databases](https://github.com/gmavridakis/ntua-advanced-databases) on Hadoop HDFS and the [clearSKY](https://github.com/gmavridakis/saas-project-clearsky) SaaS project) and a Colab notebooks playground live in the [repository list](https://github.com/gmavridakis?tab=repositories).
 
-## Currently learning
+## Where I'm heading in 2027
 
-- **Software architecture, in depth.** Domain-driven design, event-driven and hexagonal architectures, quality attributes and trade-off analysis, C4 diagrams and architecture decision records. Next milestone after CPSA-F: the iSAQB Advanced Level.
-- **AI / LLM engineering.** Agentic systems, RAG, MCP and evaluation, building on the MIT LLM-based AI Agents course. The reusable pieces land in the [`ai`](https://github.com/gmavridakis/ai) repo.
+- **Software architecture, in practice.** Owning the architecture on more projects — decision records from day one, component and C4 views, quality attributes and trade-off analysis — and the iSAQB Advanced Level (CPSA-A) as the next milestone after CPSA-F.
+- **AI / LLM engineering, deeper.** Agentic workflows, model serving, evaluation and benchmarking, latency versus cost; and bringing AI tooling into internal pipelines to automate the recurring parts of everyday engineering work. The reusable pieces land in the [`ai`](https://github.com/gmavridakis/ai) repo.
+- **Leading by delegation.** Matching work to people's strengths, more frequent feedback, and more room for the team to take initiatives.
 
 ## Certifications
 
